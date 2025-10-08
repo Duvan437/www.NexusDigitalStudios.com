@@ -1,0 +1,191 @@
+Estilos CSS (conceptuales):
+
+CSS
+
+/* Variables de color */
+:root {
+    --color-primary-dark: #1A1A1A;
+    --color-accent-blue: #00FFFF;
+    --color-accent-magenta: #FF00FF;
+    --color-text-light: #E0E0E0;
+    --color-white: #FFFFFF;
+}
+
+body {
+    font-family: 'Poppins', sans-serif; /* O una fuente similar */
+    background-color: var(--color-primary-dark);
+    color: var(--color-text-light);
+    margin: 0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #000000; /* Negro profundo para la barra de navegación */
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 40px; /* Ajusta el tamaño del logo */
+}
+
+.main-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.main-nav li {
+    margin-left: 30px;
+}
+
+.main-nav a {
+    color: var(--color-text-light);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover {
+    color: var(--color-accent-blue);
+}
+
+.social-links .social-icon {
+    /* Estilos para los íconos de redes sociales, usando SVG o fuentes de íconos */
+    margin-left: 15px;
+    color: var(--color-text-light);
+    font-size: 20px;
+}
+
+/* Hero Banner */
+.hero-banner {
+    background-image: url('hero-banner-background.jpg'); /* Imagen de fondo del banner */
+    background-size: cover;
+    background-position: center;
+    height: 600px; /* Ajusta la altura */
+    display: flex;
+    align-items: center;
+    text-align: center;
+    position: relative; /* Para los puntos del carrusel */
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+    color: var(--color-white);
+}
+
+.hero-content h1 {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.btn-primary {
+    background-color: var(--color-accent-blue);
+    color: var(--color-primary-dark);
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-accent-magenta);
+}
+
+.carousel-dots {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+}
+
+.carousel-dots .dot {
+    width: 10px;
+    height: 10px;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    margin: 0 5px;
+    cursor: pointer;
+}
+
+.carousel-dots .dot.active {
+    background-color: var(--color-white);
+}
+
+/* Featured Games */
+.featured-games {
+    padding: 80px 0;
+    background-color: #0d0d0d; /* Un gris oscuro un poco más claro que el body */
+}
+
+.featured-games h2 {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 50px;
+    color: var(--color-accent-blue);
+}
+
+.game-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.game-card {
+    background-color: var(--color-primary-dark);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+}
+
+.game-card img {
+    width: 100%;
+    height: 200px; /* Altura fija para las miniaturas */
+    object-fit: cover;
+}
+
+.game-card h3 {
+    padding: 20px;
+    font-size: 1.3em;
+    color: var(--color-text-light);
+}
+
+/* Latest News */
+.latest-news {
+    padding: 80px 0;
+}
+
+.latest-news h2 {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 50px;
+    color: var(--color-accent-magenta);
+}
